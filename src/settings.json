@@ -1,0 +1,14 @@
+{
+  "$id": "https://youtrack.demo.app.com/settings.schema.json",
+  "secure": {
+    "youtrackToken": "perm:perm-YWRtaW4=.NDMtMA==.3F836PUCncrWrUih9BjFY1aRvvQLKM"
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "title": "Settings",
+  "description": "Choose what should be added to the Article",
+  "properties": {
+  },
+  "required":[
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "CreateArticle": {
+    "title": "Titel",
+    "project": "Wählen Sie ein Zielprojekt",
+    "projectLevel": "Wählen Sie eine Zielebene",
+    "comments": "Kommentare   ",
+    "attachments": "Anhänge   ",
+    "links": "Verknüpfte Links   ",
+    "checkboxLbl": "An den Artikel anfügen",
+    "create": "Artikel erstellen",
+    "creating": "Artikel wird erstellt...",
+    "createdLinkText": "Hier klicken, um den Artikel anzuzeigen",
+    "creatingStatus": "Artikel wird erstellt...",
+    "errorCreate": "Fehler: Beim Erstellen des Artikels ist ein Problem aufgetreten...",
+    "projectNotFound": "Keine passenden Projekte",
+    "filterItems": "Inhalte filtern",
+    "selectErrorBubble": "Wert ist erforderlich",
+    "articleNotFound": "Keine Artikel gefunden",
+    "placeholderTitle": "Aus {{id}} Erstellt",
+    "placeholder": "Bitte übergeben Sie einen Titiel",
+    "errorTitle": "Bitte Titel vergeben",
+    "selectTopLvl": "Auf oberster Ebene einfügen",
+    "loadingIssue": "Das aktuelle Ticket wird geladen",
+    "noAttachment": "Keine Anhänge gefunden",
+    "noComment": "Keine Kommentare gefunden",
+    "noLink": "Keine verlinkten Issues gefunden"
+  },
+  "Handler": {
+    "errorIssueIdMissing": "Vorgangs-ID nicht gefunden, empfangen: {{id}}",
+    "errorProjectMissing": "Projekt nicht gefunden, bitte wählen Sie ein Projekt aus",
+    "errorIssueNotFound": "Vorgang nicht gefunden",
+    "errorLinkedIssueNotFound": "Verknüpfter Link nicht gefunden",
+    "errorArticleMissing": "Übergeordneter Artikel nicht ausgewählt",
+    "errorTitle": "Bitte Titel vergeben"
+
+  },
+  "Requests": {
+    "attachmentError": "Fehler beim Anhängen von Dateien"
+  },
+  "Templates": {
+    "noDescription": "_Keine Beschreibung vorhanden_",
+    "noComments": "_Keine Kommentare_",
+    "noLinks": "_Keine verknüpften Links_",
+    "title": "**Titel**",
+    "issueLink": "Aus [{{id}}]({{link}}) Erstellt",
+    "description": "**Beschreibung**",
+    "comments": "**Kommentare**",
+    "links": "**Verknüpfte Links**",
+    "commentAttachment": "  - Anhangsname: {{name}}"
+  },
+  "Getter": {
+    "getArticleError": "Kein Projekt ausgewählt",
+    "getCurrentProjectError": "IssueId nicht gefunden"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/youtrack-app.json",
+  "name": "issue-to-article",
+  "title": "Issue to Article",
+  "description": "This App lets you generate an article from an issue without manually copying and pasting the content",
+  "version": "1.0.0",
+  "vendor": {
+    "name": "twenty20",
+    "url": "https://twenty20.de"
+  },
+  "icon": "icon.svg",
+  "minYouTrackVersion": "2025.1.0",
+  "widgets": [
+    {
+      "key": "create-article",
+      "name": "Create Article",
+      "indexPath": "create-article/index.html",
+      "extensionPoint": "ISSUE_OPTIONS_MENU_ITEM",
+      "expectedDimensions": {
+        "height": 350,
+        "width": 400
+      }
+    }
+  ]
+}

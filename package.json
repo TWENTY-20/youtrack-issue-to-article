@@ -1,0 +1,47 @@
+{
+  "name": "youtrack-app-example",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.app.json && vite build && vite build --mode workflows && youtrack-app validate build",
+    "lint": "eslint --report-unused-disable-directives --max-warnings 0",
+    "pack": "del issue-to-article.zip && npx --yes bestzip issue-to-article.zip build/*",
+    "upload": "youtrack-app upload build"
+  },
+  "dependencies": {
+    "@jetbrains/ring-ui-built": "^7.0.52",
+    "@jetbrains/youtrack-scripting-api": "2022.1.46592",
+    "@radix-ui/react-switch": "^1.2.5",
+    "core-js": "3.43.0",
+    "i18next": "^25.2.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-i18next": "^15.5.3",
+    "react-router-dom": "^7.7.0",
+    "tailwindcss": "^4.1.10",
+    "usehooks-ts": "^3.1.1"
+  },
+  "devDependencies": {
+    "@eslint/compat": "^1.3.0",
+    "@eslint/eslintrc": "^3.3.1",
+    "@eslint/js": "^9.29.0",
+    "@jetbrains/eslint-config": "^6.0.5",
+    "@jetbrains/youtrack-apps-tools": "^0.0.2",
+    "@tailwindcss/vite": "^4.1.10",
+    "@types/node": "^24.0.3",
+    "@types/react": "^18.3.23",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.5.2",
+    "eslint": "^9.29.0",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.2.0",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.34.1",
+    "vite": "^6.3.5",
+    "vite-plugin-static-copy": "^3.0.2"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "CreateArticle": {
+    "title": "Title",
+    "project": "Choose a project",
+    "projectLevel": "Choose a level",
+    "comments": "Comments   ",
+    "attachments": "Attachments   ",
+    "links": "Related Issues   ",
+    "checkboxLbl": "Include to article",
+    "create": "Create Article",
+    "creating": "Creating...",
+    "createdLinkText": "Click here for your Article",
+    "creatingStatus": "Creating article...",
+    "errorCreate": "Error: Something went wrong creating the article...",
+    "projectNotFound": "No matching projects",
+    "filterItems": "Filter items",
+    "selectErrorBubble": "Value is required",
+    "articleNotFound": "No articles found",
+    "placeholderTitle": "Created from {{id}}",
+    "placeholder": "Please provide Title",
+    "errorTitle": "Title is required",
+    "selectTopLvl": "Insert Top Level",
+    "loadingIssue": "Loading the current issue",
+    "noAttachment": "No Attachments found",
+    "noComment": "No comments found",
+    "noLink": "No linked issues found"
+  },
+  "Handler": {
+    "errorIssueIdMissing": "Issue id not found, received: {{id}}",
+    "errorProjectMissing": "Project not found, please provide project",
+    "errorIssueNotFound": "Issue not found",
+    "errorLinkedIssueNotFound": "Linked issue not found",
+    "errorArticleMissing": "No parent article selected",
+    "errorTitle": "Title is required"
+
+  },
+  "Requests": {
+    "attachmentError": "Error while attaching files"
+  },
+  "Templates": {
+    "noDescription": "_No description provided_",
+    "title": "**Title**",
+    "issueLink": "Created from [{{id}}]({{link}})",
+    "description": "**Description**",
+    "comments": "**Comments**",
+    "links": "**Linked issues**",
+    "commentAttachment": "  - Attachment name: {{name}}"
+  },
+  "Getter": {
+    "getArticleError": "No selected project",
+    "getCurrentProjectError": "IssueId not found"
+  }
+}
